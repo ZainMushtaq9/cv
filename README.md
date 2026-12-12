@@ -35,3 +35,9 @@ GROQ_API_KEY=your_groq_api_key_here
 - **Backend:** Python Flask, Groq API (LLaMA 3.3 70B)
 - **Frontend:** Tailwind CSS, Chart.js, Font Awesome
 - **Export:** ReportLab (PDF), python-docx (Word)
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
